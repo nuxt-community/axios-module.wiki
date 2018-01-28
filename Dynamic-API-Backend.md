@@ -1,5 +1,5 @@
 BaseURL is saved into bundle on build, CANNOT be changed
-on runtime! You may use [proxy](../proxy) module for dynamically route api requests to different backend on test/staging/production.
+on runtime! You may use [proxy](https://github.com/nuxt-community/proxy-module) module for dynamically route api requests to different backend on test/staging/production.
 
 **Example: (`nuxt.config.js`)**
 
