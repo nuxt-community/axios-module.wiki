@@ -1,14 +1,14 @@
 ## From 4.x to 5.x
 
-- BaseURL options and handling have been completely rewritten.
+**BaseURL options and handling have been completely rewritten.**
 
 Please refer to the latest docs.
 
-- Default prefix is now `/` instead of `/api`.
+**Default prefix is now `/` instead of `/api`.**
 
 You have to explicitly add `/api/` in all requests.
 
-- `credentials` is now disabled by default.
+**`credentials` is now disabled by default.**
 
 For using old defaults:
 
@@ -21,7 +21,7 @@ For using old defaults:
 }
 ```
 
-- Function options have been removed.
+**Function options have been removed.**
 
 Please use new hooks system.
 
