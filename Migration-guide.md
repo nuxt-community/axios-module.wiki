@@ -1,4 +1,4 @@
-## Migrate from 4.x to 5.x
+## From 4.x to 5.x
 
 - BaseURL options and handling have been completely rewritten. Please refer to the latest docs.
 - Default prefix is now `/` instead of `/api`. You have to explicitly add `/api/` in all requests.
