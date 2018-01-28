@@ -21,8 +21,10 @@ For using old defaults:
 }
 ```
 
-**Function options have been removed.**
+**Default error interceptor removed**
 
-Please use new hooks system.
+**All lifecycle functions removed**
 
-Depricated: `redirectError`, `requestInterceptor`, `init` and `errorHandler`
+You can now easily use a plugin to extend axios and add your custom logic there. 
+
+Please see [Extending Axios](https://github.com/nuxt-community/axios-module#extending-axios) section in docs.
