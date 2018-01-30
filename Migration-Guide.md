@@ -16,7 +16,6 @@ For using old defaults:
 {
   axios: {
     prefix: '/api',
-    proxy: true,
     credentials: true    
   }
 }
